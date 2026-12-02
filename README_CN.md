@@ -281,6 +281,8 @@
     - Collection of competitions for Reinforcement Learning. 
   - [**[List] Awesome Robotics**](https://github.com/kiloreux/awesome-robotics) ![](https://img.shields.io/github/stars/kiloreux/awesome-robotics?style=social)
     - This is a list of various books, courses and other resources for robotics
+  - [**[List] Awesome Embodied AI**](https://github.com/fendouai/awesome-embodied-ai) ![](https://img.shields.io/github/stars/fendouai/awesome-embodied-ai?style=social)
+    - 具身智能与机器人资源索引，涵盖机器人学习软件、数据集、基准和硬件。
   - [**[List] Awesome RL for Natural Language Processing (NLP)**](https://github.com/adityathakker/awesome-rl-nlp) **[⚠️Inactive]** ![](https://img.shields.io/github/stars/adityathakker/awesome-rl-nlp?style=social)
     - Curated List of Reinforcement Learning Resources for Natural Language Processing.
 
