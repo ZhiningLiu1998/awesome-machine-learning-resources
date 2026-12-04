@@ -285,6 +285,8 @@ Machine Learning Paradigm
     - Collection of competitions for Reinforcement Learning. 
   - [**[List] Awesome Robotics**](https://github.com/kiloreux/awesome-robotics) ![](https://img.shields.io/github/stars/kiloreux/awesome-robotics?style=social)
     - This is a list of various books, courses and other resources for robotics
+  - [**[List] Awesome Embodied AI**](https://github.com/fendouai/awesome-embodied-ai) ![](https://img.shields.io/github/stars/fendouai/awesome-embodied-ai?style=social)
+    - Curated embodied AI and robotics resources, including robot-learning software, datasets, benchmarks, and hardware.
   - [**[List] Awesome RL for Natural Language Processing (NLP)**](https://github.com/adityathakker/awesome-rl-nlp) **[⚠️Inactive]** ![](https://img.shields.io/github/stars/adityathakker/awesome-rl-nlp?style=social)
     - Curated List of Reinforcement Learning Resources for Natural Language Processing.
   - [**[List] Awesome RL for Cybersecurity**](https://github.com/Limmen/awesome-rl-for-cybersecurity) ![](https://img.shields.io/github/stars/limmen/awesome-rl-for-cybersecurity?style=social)
