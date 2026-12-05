@@ -1252,6 +1252,8 @@ Interdisciplinary: Machine Learning + X
   - Machine Learning for finance and investment introduction.
 - [**Machine Learning for Finance**](https://github.com/PacktPublishing/Machine-Learning-for-Finance) ![](https://img.shields.io/github/stars/PacktPublishing/Machine-Learning-for-Finance?style=social)
   - Code repository for Machine Learning for Finance (book). -->
+- [**[Code] DeepAlpha**](https://github.com/stefanoviana/deepalpha) ![](https://img.shields.io/github/stars/stefanoviana/deepalpha?style=social)
+  - Crypto trading bot with a script that trains a LightGBM classifier on technical indicators to predict price direction. The bot sends startup telemetry by default; set `DISABLE_TELEMETRY=true` to turn it off.
 
 - [**[List] AML & Sanctions ML**](https://github.com/RishabhPande/aml-sanctions-ml)
   - Curated AML and sanctions machine-learning references, with peer-reviewed papers, marked preprints, patent publication types, datasets, tools and dated regulatory news.
