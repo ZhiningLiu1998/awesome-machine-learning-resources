@@ -174,6 +174,8 @@ General Machine Learning
     - scikit-learn: machine learning in Python.
 
 - *Research*
+  - [**[List] AI Paper Notes**](https://github.com/zhaoyang97/Paper-Notes) ![](https://img.shields.io/github/stars/zhaoyang97/Paper-Notes?style=social)
+    - Structured paper notes from major machine learning, NLP, and computer vision conferences, organized by venue and topic. Available in Chinese and English.
   - [**[List] Papers-Literature-ML-DL-RL-AI**](https://github.com/tirthajyoti/Papers-Literature-ML-DL-RL-AI) ![](https://img.shields.io/github/stars/tirthajyoti/Papers-Literature-ML-DL-RL-AI?style=social)
     - Impactful and widely cited papers and literature on ML/DL/RL/AI.
   - [**[List] Awesome Deep Learning**](https://github.com/ChristosChristofidis/awesome-deep-learning) **[⚠️Inactive]** ![](https://img.shields.io/github/stars/ChristosChristofidis/awesome-deep-learning?style=social)

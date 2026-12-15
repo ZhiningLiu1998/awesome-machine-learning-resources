@@ -170,6 +170,8 @@
     - scikit-learn: machine learning in Python.
 
 - 研究
+  - [**[List] AI Paper Notes**](https://github.com/zhaoyang97/Paper-Notes) ![](https://img.shields.io/github/stars/zhaoyang97/Paper-Notes?style=social)
+    - 按会议和研究方向整理的 AI 顶会论文解读，覆盖机器学习、自然语言处理和计算机视觉，提供中文和英文版。
   - [**[List] Papers-Literature-ML-DL-RL-AI**](https://github.com/tirthajyoti/Papers-Literature-ML-DL-RL-AI) ![](https://img.shields.io/github/stars/tirthajyoti/Papers-Literature-ML-DL-RL-AI?style=social)
     - Impactful and widely cited papers and literature on ML/DL/RL/AI.
   - [**[List] Awesome Deep Learning**](https://github.com/ChristosChristofidis/awesome-deep-learning) **[⚠️Inactive]** ![](https://img.shields.io/github/stars/ChristosChristofidis/awesome-deep-learning?style=social)
