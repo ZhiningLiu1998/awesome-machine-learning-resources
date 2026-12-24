@@ -780,6 +780,8 @@ Machine Learning Task & Application
     - Reading List for Topics in Multimodal Machine Learning.
   - [**[List] Awesome Multimodal Research**](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research) ![](https://img.shields.io/github/stars/Eurus-Holmes/Awesome-Multimodal-Research?style=social)
     - Multimodal Machine Learning research papers.
+  - [**[List] Voice Agent Benchmark Landscape**](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) ![](https://img.shields.io/github/stars/Sophon-LLC/voice-agent-benchmark-landscape?style=social)
+    - A catalog of benchmarks for voice agents and related speech tasks, with a CLI for filtering by capability.
 
 - *Cross-modal*
   - [**[List] Cross-modal Retrieval Tutorial**](https://github.com/Paranioar/Cross-modal_Retrieval_Tutorial) ![](https://img.shields.io/github/stars/Paranioar/Cross-modal_Retrieval_Tutorial?style=social)

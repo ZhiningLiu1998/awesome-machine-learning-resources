@@ -772,6 +772,8 @@
     - Reading List for Topics in Multimodal Machine Learning.
   - [**[List] Awesome Multimodal Research**](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research) ![](https://img.shields.io/github/stars/Eurus-Holmes/Awesome-Multimodal-Research?style=social)
     - Multimodal Machine Learning research papers.
+  - [**[List] Voice Agent Benchmark Landscape**](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) ![](https://img.shields.io/github/stars/Sophon-LLC/voice-agent-benchmark-landscape?style=social)
+    - 语音代理及相关语音任务的评测基准目录，并提供可按能力筛选的命令行工具。
 
 - *Cross-modal*
   - [**[List] Cross-modal Retrieval Tutorial**](https://github.com/Paranioar/Cross-modal_Retrieval_Tutorial) ![](https://img.shields.io/github/stars/Paranioar/Cross-modal_Retrieval_Tutorial?style=social)
